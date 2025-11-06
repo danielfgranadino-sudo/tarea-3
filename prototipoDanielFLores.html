@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CiberShieldPro - Educación en Ciberseguridad</title>
+    <style>
+        /* --- ESTILOS GENERALES --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background: linear-gradient(135deg, #1a2a6c 0%, #2c3e50 100%);
+            color: #333;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* --- HEADER --- */
+        header {
+            background: linear-gradient(45deg, #0f1b3a, #1c2e4a);
+            color: white;
+            text-align: center;
+            padding: 3rem 0;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-bottom: 5px solid #3498db;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .logo {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+        }
+
+        /* --- NAVEGACIÓN --- */
+        nav {
+            background: rgba(44, 62, 80, 0.9);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+
+        nav li {
+            margin: 0 1.5rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+
+        nav a:hover {
+            background: rgba(52, 152, 219, 0.3);
+        }
+
+        /* --- SECCIONES --- */
+        section {
+            background: white;
+            margin: 2rem auto;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        h2 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+            line-height: 1.7;
+        }
+
+        /* --- MODELO DE CAJA MEJORADO --- */
+        #inicio {
+            border-left: 5px solid #3498db;
+            text-align: center;
+        }
+
+        #tema {
+            border-left: 5px solid #e74c3c;
+        }
+
+        #funcionalidades {
+            border-left: 5px solid #2ecc71;
+        }
+
+        #infraestructura {
+            border-left: 5px solid #f39c12;
+        }
+
+        #promocion {
+            border-left: 5px solid #9b59b6;
+        }
+
+        #prototipo {
+            border-left: 5px solid #1abc9c;
+        }
+
+        /* --- TARJETAS DE FUNCIONALIDADES --- */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .feature-card {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+            border-top: 4px solid #3498db;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-card h3 {
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+        }
+
+        /* --- BOTONES --- */
+        .btn {
+            display: inline-block;
+            background: #3498db;
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background 0.3s, transform 0.2s;
+            border: none;
+            cursor: pointer;
+            margin: 0.5rem;
+        }
+
+        .btn:hover {
+            background: #2980b9;
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: #2c3e50;
+        }
+
+        .btn-secondary:hover {
+            background: #1a252f;
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 15px;
+            }
+            
+            header {
+                padding: 2rem 0;
+            }
+            
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            section {
+                margin: 1.5rem auto;
+                padding: 1.5rem;
+            }
+            
+            nav ul {
+                flex-wrap: wrap;
+            }
+            
+            nav li {
+                margin: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">🛡️</div>
+            <h1>CiberShieldPro</h1>
+            <p>Educación en Ciberseguridad para Todos</p>
+        </header>
+        
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#tema">Tema</a></li>
+                <li><a href="#funcionalidades">Funcionalidades</a></li>
+                <li><a href="#infraestructura">Infraestructura</a></li>
+                <li><a href="#promocion">Promoción</a></li>
+                <li><a href="#prototipo">Prototipo</a></li>
+            </ul>
+        </nav>
+        
+        <section id="inicio">
+            <h2>Bienvenido a CiberShieldPro</h2>
+            <p>Este es el prototipo funcional del sitio web desarrollado como parte de mi proyecto académico sobre ciberseguridad.</p>
+            <a href="#prototipo" class="btn">Ver Prototipo Completo</a>
+        </section>
+        
+        <section id="tema">
+            <h2>¿Por qué Ciberseguridad?</h2>
+            <p>El tema seleccionado para este proyecto es la educación en ciberseguridad para usuarios cotidianos y pequeñas empresas.</p>
+        </section>
+        
+        <section id="funcionalidades">
+            <h2>Estructura y Contenidos del Sitio</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <h3>Inicio</h3>
+                    <p>Página principal con acceso rápido a todas las secciones.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Cursos Básicos</h3>
+                    <p>Tutoriales interactivos sobre seguridad digital.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="infraestructura">
+            <h2>Infraestructura Digital</h2>
+            <p><strong>Dominio:</strong> CiberShieldPro.com</p>
+            <p><strong>Hosting:</strong> Hostinger</p>
+        </section>
+        
+        <section id="promocion">
+            <h2>Plan de Difusión</h2>
+            <p>Estrategias de SEO, redes sociales y colaboraciones.</p>
+        </section>
+        
+        <section id="prototipo">
+            <h2>Prototipo Interactivo</h2>
+            <p>Este sitio web representa el prototipo funcional de CiberShieldPro.</p>
+            <a href="#" class="btn">Probar Demo</a>
+        </section>
+    </div>
+
+    <script>
+        // Smooth scroll para navegación
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                window.scrollTo({
+                    top: targetElement.offsetTop - 80,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
